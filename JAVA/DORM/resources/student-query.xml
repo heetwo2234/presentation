@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+
+  	<entry key="insertStudent">
+    	INSERT INTO STUDENT (STUDENT_NO, USER_ID, AGE, DORMITORY, ADDRESS, GENDER, ENROLL_DATE)
+    	VALUES (SEQ_STUDENT_NO.NEXTVAL, ?, ?, ?, ?, ?, SYSDATE)
+	</entry>
+	
+    <entry key="selectAllStudents">
+    	SELECT STUDENT_NO, USER_ID, AGE, DORMITORY, ADDRESS, GENDER, ENROLL_DATE
+    	FROM STUDENT
+    	ORDER BY STUDENT_NO
+	</entry>
+
+
+    <entry key="deleteStudent">
+        DELETE FROM STUDENT
+        WHERE STUDENT_NO = ?
+    </entry>
+
+</properties>
